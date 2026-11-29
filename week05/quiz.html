@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz HTML</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+<body>
+    <header>
+        <h1>HTML & CSS Quiz</h1>
+    </header>
+
+    <main>
+        <form>
+        <fieldset>
+        <label for="q1">What HTML tag is used to define the largest heading on the webpage ?</label>
+        <input type="text" id="q1" name="q1">
+        </fieldset>
+        <fieldset>
+        <label for="q1">Explain the difference between using an id selector and a class selector in CSS.</label>
+        <textarea id="q2" name="q2" rows="3"></textarea>
+        </fieldset>
+        <fieldset>
+        <label for="q3">What attribute is used inside an <a> tag to specify the destination url of a link ?</label>
+        <select id="q3" name="q3">
+            <option value="" selected disabled>Select One ...</option>
+            <option value="href">href</option>
+            <option value="src">src</option>
+            <option value="link">link</option>
+            <option value="target">target</option>
+        </select>
+        </fieldset>
+        <fieldset>
+        <label for="q4">
+            Consider the following CSS:<br>
+            .container{ <br>
+                width:400px;<br>
+                padding:20px;<br>
+                margin:10px;<br>
+            }<br>
+            What is the total horizontal space in pixels occupied by the .container including its content, padding and margin ?
+        </label>
+        <input type="number" id="q4" name="q4">
+        </fieldset>
+        <button type="submit">Submit Quiz</button>
+        <footer>
+
+        </footer>
+        </form>
+    </main>
+</body>
+</html>
